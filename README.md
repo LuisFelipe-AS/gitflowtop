@@ -1,3 +1,3 @@
 # gitflowtop
 
-Alteração feita direto do git hub.
+Alteração feita direto do GITHUB(2).
